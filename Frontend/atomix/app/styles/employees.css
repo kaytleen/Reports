@@ -1,0 +1,191 @@
+/* Фильтр сотрудников */
+.employees-filter-menu .ui-filter-menu__panel {
+  width: min(560px, calc(100vw - 40px));
+}
+
+.employees-filter-menu .ui-filter-menu__content {
+  min-width: 0;
+}
+
+
+.employees-filter-menu .ui-filter-sidebar,
+.employees-filter-menu .ui-filter-menu__sidebar,
+.employees-filter-menu .ui-filter-groups {
+  width: 180px;
+  flex: 0 0 180px;
+}
+
+.employees-filter-menu .filter-checkboxes {
+  gap: 6px;
+}
+
+.employees-filter-menu .filter-checkbox-label {
+  gap: 6px;
+  padding: 8px 10px;
+}
+
+.employees-filter-menu .filter-checkbox-label input[type="checkbox"] {
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.employees-filter-menu__actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 14px;
+  margin-top: 14px;
+  border-top: 1px solid var(--color-border);
+}
+
+.btn--small {
+  padding: 6px 12px;
+  font-size: 13px;
+}
+
+/* Остальные стили */
+.employees-page {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.employees-toolbar {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.employees-toolbar__left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.employees-toolbar__right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.employees-search {
+  width: 260px;
+}
+
+.role-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  background: transparent;
+  color: #374151;
+}
+
+.role-badge.role-inactive {
+  background: #fff7ed;
+  color: #ea580c;
+  border: 1px solid #fed7aa;
+}
+
+.employee-number {
+  text-align: center;
+  font-weight: 600;
+  color: #6b7280;
+  width: 50px;
+}
+
+.status-cell {
+  text-align: center;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-badge.status-active {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-badge.status-inactive {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.action-buttons {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.icon-btn--activate {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+}
+
+.icon-btn--activate:hover {
+  background: #bbf7d0;
+}
+
+.filter-radio-label input[type="radio"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #2563eb;
+  margin: 0;
+}
+
+.filter-radio-label span {
+  font-weight: 500;
+}
+
+/* Скроллбар для списков фильтров */
+.filter-checkboxes::-webkit-scrollbar {
+  width: 6px;
+}
+
+.filter-checkboxes::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.filter-checkboxes::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.filter-checkboxes::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+@media (max-width: 720px) {
+ .employees-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .employees-toolbar__left,
+  .employees-toolbar__right {
+    width: 100%;
+  }
+  
+  .employees-search {
+    flex: 1;
+  }
+
+
+  .employees-filter-menu .ui-filter-menu__panel {
+    width: calc(100vw - 24px);
+  }
+}
